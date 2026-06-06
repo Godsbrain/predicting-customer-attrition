@@ -19,3 +19,5 @@ Core Libraries: pandas, numpy, scikit-learn, xgboost, imblearn
 Visualization: matplotlib, seaborn
 
 Development Environment: Jupyter Notebooks
+
+![Customer Churn Feature Importance](feature_importance.png)
